@@ -10,8 +10,7 @@ export const InventoryScreen = () => {
 
   return (
     <View style={COMMON_STYLES.container}>
-      <View style={COMMON_STYLES.header}>
-        <Text style={COMMON_STYLES.title}>Inventory</Text>
+      <View style={{ paddingHorizontal: SPACING.lg, paddingBottom: SPACING.md }}>
         <View style={styles.searchBarContainer}>
           <View style={styles.searchBar}>
             <Search size={20} color={COLORS.textSecondary} />

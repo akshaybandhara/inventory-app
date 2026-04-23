@@ -4,9 +4,7 @@ import { COMMON_STYLES } from '../../theme/index';
 export const AddProductScreen = () => {
   return (
     <ScrollView style={COMMON_STYLES.container}>
-      <View style={COMMON_STYLES.header}>
-        <Text style={COMMON_STYLES.title}>Add New Product</Text>
-      </View>
+      <View style={{ height: 16 }} />
       <View style={COMMON_STYLES.form}>
         <Text style={COMMON_STYLES.label}>Product Name</Text>
         <TextInput placeholder="e.g. Sony WH-1000XM5" style={COMMON_STYLES.input} />

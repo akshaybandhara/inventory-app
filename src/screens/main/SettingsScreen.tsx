@@ -6,9 +6,7 @@ export const SettingsScreen = ({ navigation, route }: any) => {
 
   return (
     <View style={COMMON_STYLES.container}>
-      <View style={COMMON_STYLES.header}>
-        <Text style={COMMON_STYLES.title}>Settings</Text>
-      </View>
+      <View style={{ height: 24 }} />
       <View style={COMMON_STYLES.form}>
         <TouchableOpacity
           style={[COMMON_STYLES.submitBtn, { backgroundColor: COLORS.error, marginTop: 0 }]}
